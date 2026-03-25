@@ -68,13 +68,12 @@ export const PostCard = ({ post, currentUserId }: PostCardProps) => {
 
 const styles = StyleSheet.create({
   postContainer: {
-    backgroundColor: "#eee",
+    backgroundColor: "#fff",
     borderRadius: 16,
-    overflow: "hidden",
     marginBottom: 16,
     shadowColor: "#000",
     shadowOffset: { width: 0, height: 2 },
-    shadowOpacity: 0.1,
+    shadowOpacity: 0.2,
     shadowRadius: 8,
     elevation: 3,
   },
